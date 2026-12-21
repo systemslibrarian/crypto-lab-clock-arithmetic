@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Montgomery multiplication",
+    "citation": "Peter L. Montgomery. Modular multiplication without trial division. Mathematics of Computation, 1985, pp. 519-521.",
+    "doi": "10.1090/S0025-5718-1985-0777282-X",
+    "catalogId": null,
+    "checkedUtc": "2026-12-21",
+    "note": "The original multiplication-method paper already cited by the arithmetic exhibit."
+  },
+  {
+    "label": "Arithmetic teaching context",
+    "citation": "Christof Paar, Jan Pelzl. Understanding Cryptography. Springer, 2010.",
+    "doi": "10.1007/978-3-642-04101-3",
+    "catalogId": null,
+    "checkedUtc": "2026-12-21",
+    "note": "The first edition already cited by this lab; this DOI identifies the whole 2010 textbook."
+  },
+  {
+    "label": "Finite-field parameter specification",
+    "citation": "D. Gillmor. Negotiated Finite Field Diffie-Hellman Ephemeral Parameters for Transport Layer Security (TLS). RFC 7919, 2016.",
+    "doi": "10.17487/RFC7919",
+    "catalogId": "CL30810",
+    "checkedUtc": "2026-12-21",
+    "note": "The existing Appendix A.1 reference for standardized finite-field groups; the lab’s small-number arithmetic remains separately scoped."
+  }
+]

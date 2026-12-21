@@ -79,3 +79,15 @@ Heavy computations and HTML preparation run in a cancellable Worker; the page re
 *One of the browser demos in the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
 
 *"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*
+
+## Further reading
+
+<!-- BEGIN GENERATED FURTHER READING -->
+
+- **Montgomery multiplication.** Peter L. Montgomery. Modular multiplication without trial division. Mathematics of Computation, 1985, pp. 519-521. [doi:10.1090/S0025-5718-1985-0777282-X](https://doi.org/10.1090/S0025-5718-1985-0777282-X). The original multiplication-method paper already cited by the arithmetic exhibit.
+- **Arithmetic teaching context.** Christof Paar, Jan Pelzl. Understanding Cryptography. Springer, 2010. [doi:10.1007/978-3-642-04101-3](https://doi.org/10.1007/978-3-642-04101-3). The first edition already cited by this lab; this DOI identifies the whole 2010 textbook.
+- **Finite-field parameter specification.** D. Gillmor. Negotiated Finite Field Diffie-Hellman Ephemeral Parameters for Transport Layer Security (TLS). RFC 7919, 2016. [doi:10.17487/RFC7919](https://doi.org/10.17487/RFC7919). The existing Appendix A.1 reference for standardized finite-field groups; the lab’s small-number arithmetic remains separately scoped.
+
+<!-- END GENERATED FURTHER READING -->
+
+The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.

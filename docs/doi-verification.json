@@ -1,0 +1,61 @@
+{
+  "checkedUtc": "2026-12-21T11:25:32.654047+00:00",
+  "scope": "Bibliographic DOI, author and edition checks for defining constructions and secure-implementation standards. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims; rollout acceptance states unchanged.",
+  "records": [
+    {
+      "catalogId": null,
+      "catalogRowAtCheck": null,
+      "doi": "10.1090/S0025-5718-1985-0777282-X",
+      "crossrefDoi": "10.1090/s0025-5718-1985-0777282-x",
+      "title": "Modular multiplication without trial division",
+      "authors": [
+        "Peter L. Montgomery"
+      ],
+      "year": 1985,
+      "publisher": "American Mathematical Society (AMS)",
+      "venue": "Mathematics of Computation",
+      "crossrefPages": "519-521",
+      "officialSource": "https://www.ams.org/mcom/1985-44-170/S0025-5718-1985-0777282-X/",
+      "crossrefSource": "https://api.crossref.org/works/10.1090/S0025-5718-1985-0777282-X",
+      "editionNote": "Bibliographic metadata for an existing constructive arithmetic or standards reference; no new factoring, discrete-log or hardness analysis.",
+      "catalogIdentityStatus": "Unresolved after bounded exact DOI and title searches; no catalog absence or file-equivalence claim.",
+      "publisherLandingStatus": "AMS landing unavailable via browser; publisher-deposited Crossref metadata verified."
+    },
+    {
+      "catalogId": null,
+      "catalogRowAtCheck": null,
+      "doi": "10.1007/978-3-642-04101-3",
+      "crossrefDoi": "10.1007/978-3-642-04101-3",
+      "title": "Understanding Cryptography",
+      "authors": [
+        "Christof Paar",
+        "Jan Pelzl"
+      ],
+      "year": 2010,
+      "publisher": "Springer Berlin Heidelberg",
+      "venue": "Springer",
+      "crossrefPages": null,
+      "officialSource": "https://link.springer.com/book/10.1007/978-3-642-04101-3",
+      "crossrefSource": "https://api.crossref.org/works/10.1007/978-3-642-04101-3",
+      "editionNote": "Bibliographic metadata for an existing constructive arithmetic or standards reference; no new factoring, discrete-log or hardness analysis.",
+      "catalogIdentityStatus": "Unresolved after bounded exact DOI and title searches; no catalog absence or file-equivalence claim."
+    },
+    {
+      "catalogId": "CL30810",
+      "catalogRowAtCheck": 57107,
+      "doi": "10.17487/RFC7919",
+      "crossrefDoi": "10.17487/rfc7919",
+      "title": "Negotiated Finite Field Diffie-Hellman Ephemeral Parameters for Transport Layer Security (TLS)",
+      "authors": [
+        "D. Gillmor"
+      ],
+      "year": 2016,
+      "publisher": "RFC Editor",
+      "venue": "RFC 7919",
+      "crossrefPages": null,
+      "officialSource": "https://www.rfc-editor.org/info/rfc7919",
+      "crossrefSource": "https://api.crossref.org/works/10.17487/RFC7919",
+      "editionNote": "Bibliographic metadata for an existing constructive arithmetic or standards reference; no new factoring, discrete-log or hardness analysis."
+    }
+  ]
+}
