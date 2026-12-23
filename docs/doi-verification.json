@@ -56,6 +56,57 @@
       "officialSource": "https://www.rfc-editor.org/info/rfc7919",
       "crossrefSource": "https://api.crossref.org/works/10.17487/RFC7919",
       "editionNote": "Bibliographic metadata for an existing constructive arithmetic or standards reference; no new factoring, discrete-log or hardness analysis."
+    },
+    {
+      "catalogId": "CL18653",
+      "doi": "10.1109/tit.1978.1055817",
+      "title": "An Improved Algorithm for Computing Logarithms over GF(p) and Its Cryptographic Significance",
+      "authors": [
+        "Stephen C. Pohlig",
+        "Martin E. Hellman"
+      ],
+      "year": 1978,
+      "publisher": "Institute of Electrical and Electronics Engineers",
+      "venue": "IEEE Transactions on Information Theory 24(1)",
+      "pages": "106-110",
+      "citation": "Stephen C. Pohlig, Martin E. Hellman. An Improved Algorithm for Computing Logarithms over GF(p) and Its Cryptographic Significance. IEEE Transactions on Information Theory 24(1), 1978, pp. 106-110.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1109/tit.1978.1055817",
+      "catalogIdentityStatus": "DOI, title, year and first author matched the Master Catalog row (OpenAlex lists the title with the suffix (Corresp.) and the first author as S.C. Pohlig). The note was checked against the OpenAlex abstract.",
+      "checkedUtc": "2026-12-23"
+    },
+    {
+      "catalogId": "CL16142",
+      "doi": "10.1007/bfb0052240",
+      "title": "A Key Recovery Attack on Discrete Log-based Schemes Using a Prime Order Subgroup",
+      "authors": [
+        "Chae Hoon Lim",
+        "Pil Joong Lee"
+      ],
+      "year": 1997,
+      "publisher": "Springer Science+Business Media",
+      "venue": "Advances in Cryptology – CRYPTO 1997, LNCS 1294",
+      "pages": "249-263",
+      "citation": "Chae Hoon Lim, Pil Joong Lee. A Key Recovery Attack on Discrete Log-based Schemes Using a Prime Order Subgroup. Advances in Cryptology – CRYPTO 1997, LNCS 1294, 1997, pp. 249-263.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/bfb0052240",
+      "catalogIdentityStatus": "DOI, title, year and first author matched the Master Catalog row. OpenAlex has no abstract for this paper or for its second record without a DOI, so the note claims no more than the title and points to the lab's own text.",
+      "checkedUtc": "2026-12-23"
+    },
+    {
+      "catalogId": "CL29978",
+      "doi": "10.1007/3-540-45353-9_15",
+      "title": "Distinguishing Exponent Digits by Observing Modular Subtractions",
+      "authors": [
+        "Colin D. Walter",
+        "Susan Thompson"
+      ],
+      "year": 2001,
+      "publisher": "Springer Science+Business Media",
+      "venue": "Topics in Cryptology – CT-RSA 2001",
+      "pages": "192-207",
+      "citation": "Colin D. Walter, Susan Thompson. Distinguishing Exponent Digits by Observing Modular Subtractions. Topics in Cryptology – CT-RSA 2001, 2001, pp. 192-207.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-45353-9_15",
+      "catalogIdentityStatus": "DOI, title, year and first author matched the Master Catalog row. OpenAlex has no abstract for this paper, so the note claims no more than the title and points to the lab's own text.",
+      "checkedUtc": "2026-12-23"
     }
   ]
 }

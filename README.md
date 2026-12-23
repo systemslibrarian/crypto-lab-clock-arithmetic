@@ -39,17 +39,6 @@ npm ci
 npm run dev
 ```
 
-## Related Demos
-
-- [Educational RSA](https://systemslibrarian.github.io/crypto-lab-rsa-educational/) — the inverse becomes d; fast exponentiation traces.
-- [RSA Forge](https://systemslibrarian.github.io/crypto-lab-rsa-forge/) — Håstad’s attack and software-simulated CRT faults, both confirmed from executed source.
-- [Prime Witness](https://systemslibrarian.github.io/crypto-lab-prime-witness/) — Fermat as a primality test, and its liars.
-- [Log Forge](https://systemslibrarian.github.io/crypto-lab-log-forge/) — discrete-log algorithms and Pohlig–Hellman.
-- [ElGamal Plain](https://systemslibrarian.github.io/crypto-lab-elgamal-plain/) — full-group versus subgroup message encoding.
-- [Residue Gate](https://systemslibrarian.github.io/crypto-lab-residue-gate/) — squares and symbols.
-- [DH MITM](https://systemslibrarian.github.io/crypto-lab-diffie-hellman-mitm/) — the exchange and its authentication.
-- [AES Anatomy](https://systemslibrarian.github.io/crypto-lab-aes-anatomy/) — polynomial arithmetic over GF(2⁸).
-
 ## Build & Verify
 
 ```bash
@@ -74,20 +63,40 @@ The mutation runner requires committed source and records 38 concrete mutations,
 
 Heavy computations and HTML preparation run in a cancellable Worker; the page reports their measured elapsed time. The Montgomery exhibit additionally separates context/encoding setup, an ordinary 4,096-operation loop, the matching encoded loop and final decoding. The encoded loop executes the implementation’s validation and trace-object work on every operation, so its single-run values are neither a general benchmark nor a constant-time claim. Factorisation is exact trial division through 10¹², counting through 10⁶, prime-group enumeration through 10⁴, and displayed wrap/walk experiments through modulus 10⁴. Inputs above the declared budget are refused. BigInt arithmetic stays exact above 2⁵³. Large unit lists are paginated, and wide data regions are keyboard-scrollable. Subgroup construction reuses one primitive root across every divisor instead of enumerating all generators again for each subgroup.
 
+## Further reading
+
+<!-- BEGIN GENERATED FURTHER READING -->
+
+The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.
+
+- **Montgomery multiplication.** Peter L. Montgomery. Modular multiplication without trial division. Mathematics of Computation, 1985, pp. 519-521. [doi:10.1090/S0025-5718-1985-0777282-X](https://doi.org/10.1090/S0025-5718-1985-0777282-X). The original multiplication-method paper already cited by the arithmetic exhibit.
+- **Arithmetic teaching context.** Christof Paar, Jan Pelzl. Understanding Cryptography. Springer, 2010. [doi:10.1007/978-3-642-04101-3](https://doi.org/10.1007/978-3-642-04101-3). The first edition already cited by this lab; this DOI identifies the whole 2010 textbook.
+- **Pohlig–Hellman discrete logarithms.** Stephen C. Pohlig, Martin E. Hellman. An Improved Algorithm for Computing Logarithms over GF(p) and Its Cryptographic Significance. IEEE Transactions on Information Theory 24(1), 1978, pp. 106-110. [doi:10.1109/tit.1978.1055817](https://doi.org/10.1109/tit.1978.1055817). Computes discrete logarithms modulo p quickly when p − 1 has only small prime factors and says such p must be avoided: the prime factors of the group order that exhibits 4 and 5 use to find orders and test generators also decide how hard the discrete logarithm is.
+- **Key-recovery attack in a prime-order subgroup.** Chae Hoon Lim, Pil Joong Lee. A Key Recovery Attack on Discrete Log-based Schemes Using a Prime Order Subgroup. Advances in Cryptology – CRYPTO 1997, LNCS 1294, 1997, pp. 249-263. [doi:10.1007/bfb0052240](https://doi.org/10.1007/bfb0052240). A key-recovery attack on discrete-log schemes that work in a prime-order subgroup, the kind of group exhibit 5 calls useful for real Diffie–Hellman; read it with the lab’s note that a deployed protocol also needs vetted parameters and checks on each peer’s public value.
+- **Side channel in modular subtractions.** Colin D. Walter, Susan Thompson. Distinguishing Exponent Digits by Observing Modular Subtractions. Topics in Cryptology – CT-RSA 2001, 2001, pp. 192-207. [doi:10.1007/3-540-45353-9_15](https://doi.org/10.1007/3-540-45353-9_15). Tells exponent digits apart by observing the modular subtractions an exponentiation performs; exhibit 7’s REDC ends with such a subtraction whenever its candidate is too large, and the lab notes that its trace and timings establish no side-channel resistance.
+- **Finite-field parameter specification.** D. Gillmor. Negotiated Finite Field Diffie-Hellman Ephemeral Parameters for Transport Layer Security (TLS). RFC 7919, 2016. [doi:10.17487/RFC7919](https://doi.org/10.17487/RFC7919). The existing Appendix A.1 reference for standardized finite-field groups; the lab’s small-number arithmetic remains separately scoped.
+
+<!-- END GENERATED FURTHER READING -->
+
+## Related demos
+
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+- [Educational RSA](https://systemslibrarian.github.io/crypto-lab-rsa-educational/)
+- [RSA Forge](https://systemslibrarian.github.io/crypto-lab-rsa-forge/)
+- [Prime Witness](https://systemslibrarian.github.io/crypto-lab-prime-witness/)
+- [Log Forge](https://systemslibrarian.github.io/crypto-lab-log-forge/)
+- [ElGamal Plain](https://systemslibrarian.github.io/crypto-lab-elgamal-plain/)
+- [Residue Gate](https://systemslibrarian.github.io/crypto-lab-residue-gate/)
+- [DH MITM](https://systemslibrarian.github.io/crypto-lab-diffie-hellman-mitm/)
+- [AES Anatomy](https://systemslibrarian.github.io/crypto-lab-aes-anatomy/)
+
+<!-- END GENERATED RELATED DEMOS -->
+
+The page and these two lists share `src/reading.json` and `src/related.json`. Run `npm run reading:write` after editing either; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
+
 ---
 
 *One of the browser demos in the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
 
 *"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*
-
-## Further reading
-
-<!-- BEGIN GENERATED FURTHER READING -->
-
-- **Montgomery multiplication.** Peter L. Montgomery. Modular multiplication without trial division. Mathematics of Computation, 1985, pp. 519-521. [doi:10.1090/S0025-5718-1985-0777282-X](https://doi.org/10.1090/S0025-5718-1985-0777282-X). The original multiplication-method paper already cited by the arithmetic exhibit.
-- **Arithmetic teaching context.** Christof Paar, Jan Pelzl. Understanding Cryptography. Springer, 2010. [doi:10.1007/978-3-642-04101-3](https://doi.org/10.1007/978-3-642-04101-3). The first edition already cited by this lab; this DOI identifies the whole 2010 textbook.
-- **Finite-field parameter specification.** D. Gillmor. Negotiated Finite Field Diffie-Hellman Ephemeral Parameters for Transport Layer Security (TLS). RFC 7919, 2016. [doi:10.17487/RFC7919](https://doi.org/10.17487/RFC7919). The existing Appendix A.1 reference for standardized finite-field groups; the lab’s small-number arithmetic remains separately scoped.
-
-<!-- END GENERATED FURTHER READING -->
-
-The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.

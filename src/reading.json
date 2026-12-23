@@ -16,6 +16,30 @@
     "note": "The first edition already cited by this lab; this DOI identifies the whole 2010 textbook."
   },
   {
+    "label": "Pohlig–Hellman discrete logarithms",
+    "citation": "Stephen C. Pohlig, Martin E. Hellman. An Improved Algorithm for Computing Logarithms over GF(p) and Its Cryptographic Significance. IEEE Transactions on Information Theory 24(1), 1978, pp. 106-110.",
+    "doi": "10.1109/tit.1978.1055817",
+    "catalogId": "CL18653",
+    "checkedUtc": "2026-12-23",
+    "note": "Computes discrete logarithms modulo p quickly when p − 1 has only small prime factors and says such p must be avoided: the prime factors of the group order that exhibits 4 and 5 use to find orders and test generators also decide how hard the discrete logarithm is."
+  },
+  {
+    "label": "Key-recovery attack in a prime-order subgroup",
+    "citation": "Chae Hoon Lim, Pil Joong Lee. A Key Recovery Attack on Discrete Log-based Schemes Using a Prime Order Subgroup. Advances in Cryptology – CRYPTO 1997, LNCS 1294, 1997, pp. 249-263.",
+    "doi": "10.1007/bfb0052240",
+    "catalogId": "CL16142",
+    "checkedUtc": "2026-12-23",
+    "note": "A key-recovery attack on discrete-log schemes that work in a prime-order subgroup, the kind of group exhibit 5 calls useful for real Diffie–Hellman; read it with the lab’s note that a deployed protocol also needs vetted parameters and checks on each peer’s public value."
+  },
+  {
+    "label": "Side channel in modular subtractions",
+    "citation": "Colin D. Walter, Susan Thompson. Distinguishing Exponent Digits by Observing Modular Subtractions. Topics in Cryptology – CT-RSA 2001, 2001, pp. 192-207.",
+    "doi": "10.1007/3-540-45353-9_15",
+    "catalogId": "CL29978",
+    "checkedUtc": "2026-12-23",
+    "note": "Tells exponent digits apart by observing the modular subtractions an exponentiation performs; exhibit 7’s REDC ends with such a subtraction whenever its candidate is too large, and the lab notes that its trace and timings establish no side-channel resistance."
+  },
+  {
     "label": "Finite-field parameter specification",
     "citation": "D. Gillmor. Negotiated Finite Field Diffie-Hellman Ephemeral Parameters for Transport Layer Security (TLS). RFC 7919, 2016.",
     "doi": "10.17487/RFC7919",
