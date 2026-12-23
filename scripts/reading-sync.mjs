@@ -27,7 +27,7 @@ for (const r of records) {
   if (seen.has(key)) throw new Error(`Listed twice: ${key}`);
   seen.add(key);
 }
-if (!Array.isArray(related) || related.length < 2 || related.length > 8) throw new Error('src/related.json must list 2 to 8 related labs');
+if (!Array.isArray(related) || related.length < 2 || related.length > 6) throw new Error('src/related.json must list 2 to 6 related labs');
 for (const d of related) {
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(d.id ?? '') || !String(d.title ?? '').trim()) throw new Error(`A related lab needs an id (as in crypto-lab-<id>) and a title: ${JSON.stringify(d)}`);
 }

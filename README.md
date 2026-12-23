@@ -83,12 +83,10 @@ The research papers and specifications behind this lab: where each construction 
 <!-- BEGIN GENERATED RELATED DEMOS -->
 
 - [Educational RSA](https://systemslibrarian.github.io/crypto-lab-rsa-educational/)
-- [RSA Forge](https://systemslibrarian.github.io/crypto-lab-rsa-forge/)
 - [Prime Witness](https://systemslibrarian.github.io/crypto-lab-prime-witness/)
 - [Log Forge](https://systemslibrarian.github.io/crypto-lab-log-forge/)
 - [ElGamal Plain](https://systemslibrarian.github.io/crypto-lab-elgamal-plain/)
 - [Residue Gate](https://systemslibrarian.github.io/crypto-lab-residue-gate/)
-- [DH MITM](https://systemslibrarian.github.io/crypto-lab-diffie-hellman-mitm/)
 - [AES Anatomy](https://systemslibrarian.github.io/crypto-lab-aes-anatomy/)
 
 <!-- END GENERATED RELATED DEMOS -->

@@ -309,11 +309,18 @@ specs.forEach((spec, index) => {
   const id = index + 1,
     button = document.createElement('button');
   button.id = `tab-${id}`;
-  button.className = 'step';
+  button.className = 'exhibit-strip-item';
   button.setAttribute('role', 'tab');
   button.setAttribute('aria-controls', `act-${id}`);
-  button.textContent = `${id}. ${spec.title}`;
-  button.onclick = () => activate(index);
+  const num = document.createElement('span');
+  num.className = 'exhibit-strip-num';
+  num.textContent = String(id).padStart(2, '0');
+  button.append(num, ` ${spec.title}`);
+  // A click shows the panel and brings its top just under the sticky top bar.
+  button.onclick = () => {
+    activate(index);
+    (acts.children[index] as HTMLElement).scrollIntoView({ block: 'start' });
+  };
   steps.append(button);
   const section = document.createElement('section');
   section.id = `act-${id}`;
